@@ -50,7 +50,7 @@ Korean reverse-pitch (역제안) influencer marketing platform built for a 14-da
 
 - **Tailwind v4 + custom spacing collision.** `--spacing-md: 16px` hijacks `max-w-md` to 16px. Use `max-w-[28rem]` (or other arbitrary values) for modals and width caps. Same applies to other `max-w-{tshirt}` names if you redefine the matching `--spacing-*` value.
 - **PDF libs are lazy-loaded.** `jspdf` and `html2canvas` are dynamically imported inside `src/lib/pdfExport.ts`. Don't move the imports to module scope — it'd inflate the main bundle from ~435 KB back to ~1 MB.
-- **Vercel project name** is `repitch` (renamed from `frontend`). Production alias: `repitch.vercel.app`. Custom subdomains under `imurodl.me` aren't currently configured for this project.
+- **Vercel project name** is `repitch` (renamed from `frontend`). Production alias: `repitch.vercel.app`. Custom subdomains under `murod.me` aren't currently configured for this project.
 - **The matching dashboard is brand-side by design.** This contradicts a common gut reaction that the whole 역제안 flow should be influencer-driven, but the source PDFs (Phase 2 of the roadmap) explicitly specify "브랜드 조건 입력 → 추천 인플루언서 리스트". The proposal page is influencer-side; that's where the 역제안 part lives.
 
 ## When real backend arrives
